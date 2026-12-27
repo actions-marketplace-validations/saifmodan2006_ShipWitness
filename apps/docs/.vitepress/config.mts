@@ -68,5 +68,8 @@ export default defineConfig({
     socialLinks: [
       { icon: "github", link: "https://github.com/saifmodan2006/ShipWitness" },
     ],
+    footer: {
+      message: 'Listed on <a href="https://serverdex.io">Serverdex</a>',
+    },
   },
 });
